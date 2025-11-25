@@ -1,0 +1,48 @@
+:root {
+  --brown: #5d4037;
+  --brown-dark: #4a322b;
+  --accent: #ffa726;
+  --bg: #f8f5f2;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+}
+
+.bg-brown {
+  background-color: var(--brown) !important;
+  color: #fff !important;
+}
+
+.text-brown {
+  color: var(--brown) !important;
+}
+
+.btn-brown {
+  background-color: var(--brown) !important;
+  border-color: var(--brown) !important;
+  color: #fff !important;
+}
+
+.btn-brown:hover,
+.btn-brown:focus {
+  background-color: var(--brown-dark) !important;
+  border-color: var(--brown-dark) !important;
+}
+
+.card-modern {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.card-modern:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
